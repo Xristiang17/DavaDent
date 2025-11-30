@@ -1,0 +1,226 @@
+/*fondo de la página*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('Clínica.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* título */
+h1 {
+    margin-bottom: 20px;
+    text-align: center; /* Centrar el texto */
+    text-shadow: 0 0 4px #6a1b9a;
+    font-size: 100px; /* Ajusta el tamaño del texto */
+    color: rgb(46, 46, 46);
+    font-weight: bold; /* Negrita */
+    position: absolute;
+    left: 50%;
+    top: 70px;
+    transform: translate(-50%, -50%); /* Para centrar en la pantalla */
+}
+
+/*título de las páginas*/
+h3 {
+    font-size: 30px;
+    background-color: rgba(128, 0, 128, 0.8);
+    border-radius: 15px;
+    padding: 10px;
+    margin: 0 auto 10px;
+    text-align: center;
+    width: 50%;
+}
+
+/*caja que contendrá el formulario*/
+.añadirconsulta {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 7px #6a1b9a;
+    padding-top: 10px ;
+    padding-bottom: 10px;
+    border-radius: 20px;
+}
+
+/*todos estos valores son para que dentro del formulario se vea todo centrado y proporcional */
+.campo {
+    padding-right: 10px ;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.campo label {
+    width: 170px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    flex: 1;
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    border: 2px solid #6a1b9a;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 16px;
+}
+
+/*botones para enviar, editar u borrar las consultas*/
+button {
+    display: flex;
+    margin: 15px auto 0;
+    padding: 10px 20px;
+    font-size: 18px;
+    background: #6a1b9a;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/*efecto de cambiar los colores al pasar por encima de los botones el mouse*/
+button:hover {
+    background: white;
+    color: #6a1b9a;
+}
+
+/*ajuste en la caja de formulario*/
+.formulario {
+    position: absolute;
+    width: 80%;
+    padding-top: 10%;
+}
+
+/*aquí indico como se van a organizar los distintos apartados del formulario (nombre, DNI, Correo electrónico...) */
+fieldset {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, auto));
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    box-shadow: 0 0 0 1px #6a1b9a;
+}
+
+/*aquí explico todo lo relacionado con la página principal (el inicio) */
+/*hace que los puntos que nos dirigirán a las páginas se vean proporcionales con la caja de las redes sociales*/
+.Titulo {
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/*aquí estructuro las cajas para que no se toquen y se vean bien*/
+.menu {
+    position: relative;
+    display: grid; /* Con esto convierto el menú en un contenedor de cuadrícula */
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    row-gap: 20px;
+    column-gap: 60px;
+}
+
+/*apartados que nos permitirá entrar a las páginas */
+.item {
+    position: relative;
+    transition: transform 0.3s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 7px #6a1b9a;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 40px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+/*efecto para agrandar los puntos de las páginas al pasar por encima el mouse*/
+.item:hover {
+    transform: scale(1.1);
+}
+
+/*aquí edito todo el apartado de la gestión de las consultas*/
+/*aquí edito la caja que contendrá todos los datos*/
+.apartado {
+    position: absolute;
+    width: 80%;
+    margin-top: 10%;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 7px #6a1b9a;
+    border-radius: 20px;
+    padding: 10px;
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+table.apartado tbody tr:nth-child(odd) {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+table.apartado tbody tr:nth-child(even) {
+    background: rgba(0, 0, 0, 0);
+    border-radius: 10px;
+}
+
+/*aquí hacemos que los datos de dentro de las cajas se vean centrados y bien estructurados*/
+.apartado th,
+.apartado td {
+    text-align: center;       /* centra el texto horizontalmente */
+    vertical-align: middle;   /* centra verticalmente dentro de la celda */
+    padding: 8px;
+}
+
+/*aquí explico todo lo relacionado con las redes sociales*/
+/*caja que contiene las redes sociales */
+.social-section {
+    width: 80%;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 7px #6a1b9a;
+    border-radius: 15px;
+    text-align: center;
+    position: fixed;
+    bottom: 10px;
+}
+
+/*espaciado entre las imágenes de las redes */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+/*ajustar los parámetros de las imágenes de las redes sociales */
+.social-icons img {
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+/*efecto agrandar al pasar el mouse por encima de las redes sociales */
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+
